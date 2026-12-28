@@ -12,7 +12,7 @@ import com.subPkg.repositories.StudentRepository;
 import com.subPkg.services.StudentService;
 
 
-@Component
+// @Component
 public class ReadStudentRunner implements CommandLineRunner{
 
 	@Autowired 
